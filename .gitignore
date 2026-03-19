@@ -1,0 +1,21 @@
+# Compiled files
+testlang
+testlang.exe
+*.o
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Generated Java code
+GeneratedTests.java
+
+# Video and large files
+DemoVideo.mp4
+
+# IDE files
+.idea/
+.vscode/
+
+# Build artifacts
+bin/
+obj/
